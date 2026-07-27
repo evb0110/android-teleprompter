@@ -1,0 +1,12 @@
+Lensline Teleprompter bundles sherpa-onnx 1.13.2 and the
+sherpa-onnx-streaming-zipformer-en-20M-2023-02-17-mobile model.
+
+sherpa-onnx:
+https://github.com/k2-fsa/sherpa-onnx
+Apache License 2.0
+
+Streaming English model:
+https://huggingface.co/desh2608/icefall-asr-librispeech-pruned-transducer-stateless7-streaming-small
+Distributed by k2-fsa under the Apache License 2.0.
+
+AndroidX and Material Components dependencies are used under Apache License 2.0.

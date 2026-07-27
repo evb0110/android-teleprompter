@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="36dp">
+
+    <TextView
+        android:id="@+id/resultTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Recording saved"
+        android:textColor="@color/text_primary"
+        android:textSize="32sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/resultMessage"
+        android:layout_width="560dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center"
+        android:textColor="@color/text_secondary"
+        android:textSize="16sp" />
+
+    <ProgressBar
+        android:id="@+id/finalizingProgress"
+        style="?android:attr/progressBarStyle"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="22dp"
+        android:indeterminateTint="@color/accent" />
+
+    <LinearLayout
+        android:id="@+id/resultActions"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/playButton"
+            android:layout_width="150dp"
+            android:layout_height="58dp"
+            android:text="Play / Open"
+            app:backgroundTint="@color/accent"
+            app:cornerRadius="14dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/filesButton"
+            android:layout_width="150dp"
+            android:layout_height="58dp"
+            android:layout_marginStart="14dp"
+            android:text="Show in Files"
+            app:backgroundTint="@color/surface_raised"
+            app:cornerRadius="14dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/shareButton"
+            android:layout_width="130dp"
+            android:layout_height="58dp"
+            android:layout_marginStart="14dp"
+            android:text="Share"
+            app:backgroundTint="@color/surface_raised"
+            app:cornerRadius="14dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/againButton"
+            android:layout_width="150dp"
+            android:layout_height="58dp"
+            android:layout_marginStart="14dp"
+            android:text="@string/record_again"
+            app:backgroundTint="@color/surface_raised"
+            app:cornerRadius="14dp" />
+    </LinearLayout>
+</LinearLayout>
